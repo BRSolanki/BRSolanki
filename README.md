@@ -1,4 +1,4 @@
-# Hi, I'm Balvnat 👋
+# Hi, I'm Balvant 👋
 
 I'm a Full-Stack Developer and recent BCA graduate passionate about building end-to-end systems. During my college coursework, I built a strong foundation in HTML, CSS, PHP, and Python, which I now use to develop everything from AI-driven SaaS platforms to comprehensive enterprise ERPs. I enjoy bridging the gap between clean frontend interfaces and robust backend logic. 
 
